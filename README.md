@@ -17,14 +17,11 @@
   <img src="1aj.png" alt="Blinkie 15" />
   <img src="1amd.gif" alt="Blinkie 16" />
   <img src="1amd2.gif" alt="Blinkie 17" />
-  <img src="1ao3.png" alt="Blinkie 18" />
-  <img src="1aol.gif" alt="Blinkie 19" />
   <img src="1aol2.gif" alt="Blinkie 20" />
   <img src="1apple.gif" alt="Blinkie 21" />
   <img src="1apple2.gif" alt="Blinkie 22" />
   <img src="1apple4.gif" alt="Blinkie 23" />
   <img src="1blender.gif" alt="Blinkie 24" />
-  <img src="1blender.png" alt="Blinkie 25" />
   <img src="1bookmark.png" alt="Blinkie 26" />
   <img src="1brave.gif" alt="Blinkie 27" />
   <img src="1bw10.png" alt="Blinkie 28" />
