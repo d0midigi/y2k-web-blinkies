@@ -65,9 +65,6 @@
   <img src="followmeonmastodon-blinkie.gif" alt="Blinkie 63" />
   <img src="geek-girls-kick-ascii.gif" alt="Blinkie 64" />
   <img src="glitch.gif" alt="Blinkie 65" />
-  <img src="motorola-razr-v3.jpg" alt="Blinkie 66" />
-  <img src="motorola2.jpg" alt="Blinkie 67" />
-  <img src="motorola3.jpg" alt="Blinkie 68" />
   <img src="windows-windows95.gif" alt="Blinkie 69" />
   <img src="purple-stars-bg.gif" alt="Blinkie 70" />
   <img src="real-life-computer-glitch.gif" alt="Blinkie 71" />
