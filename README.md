@@ -42,7 +42,7 @@
   <img src="1bw27.gif" alt="Blinkie 43" />
   <img src="1bw28.gif" alt="Blinkie 44" />
   <img src="1bw29.gif" alt="Blinkie 45" />
-  <img src="1bw3.gif alt="Blinkie 46" />
+  <img src="1bw3.gif" alt="Blinkie 46" />
   <img src="1bw30.gif" alt="Blinkie 47" />
   <img src="1bw32.gif" alt="Blinkie 48" />
   <img src="1bw32.jpg" alt="Blinkie 49" />
@@ -50,7 +50,6 @@
   <img src="1notepad9.gif" alt="Blinkie 51" />
   <img src="1www.png" alt="Blinkie 52" />
   <img src="1y2k.gif" alt="Blinkie 53" />
-  <img src="2linus.gif" alt="Blinkie 54" />
   <img src="3rave.gif" alt="Blinkie 55" />
   <img src="aim-blinkie.gif" alt="Blinkie 56" />
   <img src="bestviewed16bit.gif" alt="Blinkie 57" />
