@@ -156,7 +156,7 @@
   <img src="88_31_02.gif" alt="Blinkie 140" />
   <img src="88_31_chatbox.gif" alt="Blinkie 141" />
   <img src="88_31freedownloads.gif" alt="Blinkie 142" />
-  <img src="88-31-banner.gif" alt="Blinkie 143" />
+  <img src="acab.gif" alt="Blinkie 143" />
   <img src="88bigwave.gif" alt="Blinkie 144" />
   <img src="88by31.gif" alt="Blinkie 145" />
   <img src="88cdroms.gif" alt="Blinkie 146" />
